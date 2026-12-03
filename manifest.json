@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "ameona.navidrome",
+  "name": "Navidrome Now Playing",
+  "version": "1.1.0",
+  "author": "Ameona",
+  "license": "MIT",
+  "description": "Shows what is playing on your Navidrome server, from any player, with cover art in a popup.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Navidrome",
+    "description": "Now playing on your Navidrome server (any device), polled over the Subsonic API.",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaults": {
+      "poll": true,
+      "interval": 15,
+      "onlyMe": true,
+      "hideWhenIdle": true,
+      "maxLabelWidth": 220,
+      "scroll": true
+    },
+    "schema": [
+      {
+        "key": "poll",
+        "type": "boolean",
+        "label": "Poll the server in the background",
+        "defaultValue": true
+      },
+      {
+        "key": "interval",
+        "type": "integer",
+        "label": "Poll every (seconds)",
+        "min": 5,
+        "max": 300,
+        "step": 5,
+        "defaultValue": 15
+      },
+      {
+        "key": "onlyMe",
+        "type": "boolean",
+        "label": "Only show my own listening",
+        "defaultValue": true
+      },
+      {
+        "key": "hideWhenIdle",
+        "type": "boolean",
+        "label": "Hide when nothing is playing",
+        "defaultValue": true
+      },
+      {
+        "key": "maxLabelWidth",
+        "type": "integer",
+        "label": "Bar label width",
+        "min": 80,
+        "max": 400,
+        "step": 10,
+        "defaultValue": 220
+      },
+      {
+        "key": "scroll",
+        "type": "boolean",
+        "label": "Scroll long titles like a ticker",
+        "defaultValue": true
+      }
+    ],
+    "defaultSection": "centerEnd"
+  }
+}

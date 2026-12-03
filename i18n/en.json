@@ -1,0 +1,13 @@
+{
+  "bar.idle": "Navidrome",
+  "panel.nothingPlaying": "Nothing playing on Navidrome",
+  "panel.notConfigured": "Not set up yet: add your server to ~/.config/omarchy/navidrome.env",
+  "panel.unreachable": "Can't reach the Navidrome server",
+  "panel.serverError": "Navidrome said: %1",
+  "panel.onPlayer": "%1 on %2",
+  "panel.justNow": "Just now",
+  "panel.minutesAgo": { "one": "%1 minute ago", "other": "%1 minutes ago" },
+  "panel.alsoListening": "Also listening",
+  "panel.localControls": "Controls: %1",
+  "panel.refresh": "Refresh"
+}
